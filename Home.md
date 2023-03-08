@@ -1,0 +1,1 @@
+![espina_de_pescado](https://i.postimg.cc/cHJtyfpw/baja-fidelidad-espina-de-pescado.jpg)Welcome to the Proyecto wiki!
